@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.getturbolift/strength-standards-mcp",
+  "title": "Turbolift Strength Standards & Barbell Math",
+  "description": "Free read-only 1RM, barbell plate loading, and OpenPowerlifting CC0 strength standards tools.",
+  "version": "1.0.0",
+  "websiteUrl": "https://getturbolift.com/mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://getturbolift.com/mcp"
+    }
+  ]
+}
